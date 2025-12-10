@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\portfolioapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\portfolioapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\models\\githubsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\models\\githubsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\models\\portfolioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\models\\portfolioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\services\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\services\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\services\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\services\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\services\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\services\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\portfolioapp\\portfolioapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B915C4D0-AC2C-43CF-92A0-D5600087B5B0}|PortfolioApp\\PortfolioApp.csproj|solutionrelative:portfolioapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\appsettings.json",
+              "RelativeDocumentMoniker": "PortfolioApp\\appsettings.json",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\appsettings.json",
+              "RelativeToolTip": "PortfolioApp\\appsettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvw0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T23:41:12.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PortfolioController.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Controllers\\PortfolioController.cs",
+              "RelativeDocumentMoniker": "PortfolioApp\\Controllers\\PortfolioController.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Controllers\\PortfolioController.cs",
+              "RelativeToolTip": "PortfolioApp\\Controllers\\PortfolioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:35:46.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GitHubService.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Services\\GitHubService.cs",
+              "RelativeDocumentMoniker": "PortfolioApp\\Services\\GitHubService.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Services\\GitHubService.cs",
+              "RelativeToolTip": "PortfolioApp\\Services\\GitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:39:43.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGitHubService.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Services\\IGitHubService.cs",
+              "RelativeDocumentMoniker": "PortfolioApp\\Services\\IGitHubService.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Services\\IGitHubService.cs",
+              "RelativeToolTip": "PortfolioApp\\Services\\IGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:39:00.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PortfolioItem.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Models\\PortfolioItem.cs",
+              "RelativeDocumentMoniker": "PortfolioApp\\Models\\PortfolioItem.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Models\\PortfolioItem.cs",
+              "RelativeToolTip": "PortfolioApp\\Models\\PortfolioItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:34:14.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GitHubSettings.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Models\\GitHubSettings.cs",
+              "RelativeDocumentMoniker": "PortfolioApp\\Models\\GitHubSettings.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Models\\GitHubSettings.cs",
+              "RelativeToolTip": "PortfolioApp\\Models\\GitHubSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:33:54.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PortfolioApp.csproj",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\PortfolioApp.csproj",
+              "RelativeDocumentMoniker": "PortfolioApp\\PortfolioApp.csproj",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\PortfolioApp.csproj",
+              "RelativeToolTip": "PortfolioApp\\PortfolioApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T23:31:23.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CachedGitHubService.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Services\\CachedGitHubService.cs",
+              "RelativeDocumentMoniker": "PortfolioApp\\Services\\CachedGitHubService.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Services\\CachedGitHubService.cs",
+              "RelativeToolTip": "PortfolioApp\\Services\\CachedGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:40:07.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Program.cs",
+              "RelativeDocumentMoniker": "PortfolioApp\\Program.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\PortfolioApp\\PortfolioApp\\Program.cs",
+              "RelativeToolTip": "PortfolioApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T23:35:51.973Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
